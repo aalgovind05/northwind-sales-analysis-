@@ -1,8 +1,9 @@
---Bonus Query
--- BUSINESS QUESTION: What % of total revenue does each product contribute? Which products cumulatively make up the first 50% of revenue?
---Techniques: CTE-SUM() OVER-ROUND()-% calc-Product
+-- Bonus Query
+-- BUSINESS QUESTION: What % of total revenue does each product contribute? 
+-- Which products cumulatively make up the first 50% of revenue?
+-- Techniques: CTE-SUM() OVER-ROUND()-% calc-Product
 -- Finding: Q8 Product revenue share & running total
---Advanced
+-- (Advanced)
 
 WITH products_revenue AS (
     SELECT p.product_name,

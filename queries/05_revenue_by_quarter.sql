@@ -2,6 +2,7 @@
 -- Include: quarter-over-quarter % change using LAG().
 -- Techniques: EXTRACT + CTE + LAG() window function
 -- Finding: Q5 product revenue by quarter
+
 WITH quarter_revenue AS(
 SELECT
     ROUND((SUM(od.unit_price * od.quantity - od.discount)) :: NUMERIC, 2)AS total_revenue,
